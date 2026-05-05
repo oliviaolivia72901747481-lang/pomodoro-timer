@@ -1,0 +1,55 @@
+:root {
+  /* Background - deeper navy palette */
+  --color-bg-primary: #0f0f1a;
+  --color-bg-secondary: rgba(22, 22, 42, 0.85);
+  --color-bg-card: rgba(26, 26, 50, 0.7);
+  --color-bg-card-hover: rgba(30, 30, 58, 0.85);
+  --color-bg-hover: rgba(255, 255, 255, 0.05);
+  --color-bg-input: rgba(10, 10, 24, 0.8);
+
+  /* Text */
+  --color-text-primary: #ececff;
+  --color-text-secondary: #9d9dbb;
+  --color-text-muted: #5e5e7a;
+
+  /* Accent - vibrant indigo gradient */
+  --color-accent: #7c6ff7;
+  --color-accent-light: #a78bfa;
+  --color-accent-hover: #8b7cf6;
+  --color-accent-glow: rgba(124, 111, 247, 0.25);
+
+  /* Phase colors - refined */
+  --color-focus: #ff6b6b;
+  --color-focus-glow: rgba(255, 107, 107, 0.3);
+  --color-break: #51cf66;
+  --color-break-glow: rgba(81, 207, 102, 0.3);
+
+  /* Border */
+  --color-border: rgba(255, 255, 255, 0.06);
+  --color-border-light: rgba(255, 255, 255, 0.1);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px var(--color-accent-glow);
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+}
